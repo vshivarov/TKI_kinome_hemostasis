@@ -1,0 +1,20 @@
+path,description
+results/tables/drug_endpoint_ROR_and_exact_sensitivity.csv,All 720 drug-endpoint ROR and exact conditional sensitivity estimates
+results/tables/endpoint_counts_and_strict_signals.csv,Endpoint burden and strict high-signal drug counts
+results/tables/CR2_clustered_models_all_adjustments.csv,Primary and reporting-context CR2/Satterthwaite models
+results/tables/leave_one_class_out_CR2.csv,Leave-one-class-out analyses
+results/tables/homogeneous_class_CR2.csv,Homogeneous-class analyses
+results/tables/named_leave_one_drug_out_CR2.csv,Separate exclusions of ibrutinib ponatinib and nilotinib
+results/tables/score_correlation_matrix.csv,Annotation correlation matrix
+results/tables/score_PCA_variance.csv,Principal-component variance summary
+results/tables/collinearity_diagnostics.csv,Correlation and variance-inflation diagnostics
+results/tables/residualized_score_CR2.csv,Post hoc residualized annotation models
+results/tables/PAEC_enrichment_multiplicity_adjusted.csv,PAEC endpoint-by-threshold multiplicity correction
+results/figures/Figure1_endpoint_burden_and_strict_signals.png,Main Figure 1
+results/figures/Figure2_drug_centered_signal_heatmap.png,Main Figure 2
+results/figures/Figure3_sentinel_high_signal_drugs.png,Main Figure 3
+results/figures/Figure4_clustered_expression_score_models.png,Main Figure 4
+results/figures/Figure5_PAEC_exploratory_annotation.png,Main Figure 5
+results/qc/sessionInfo.txt,R session information
+results/qc/reproduction_QC.csv,Core count checks
+

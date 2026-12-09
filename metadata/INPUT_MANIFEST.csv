@@ -1,0 +1,8 @@
+file,required,purpose,redistribution_status
+data/derived/model_cells.csv.gz,optional_not_included,Aggregate model-ready report cells,Generate locally only if authorized
+data/derived/drug_annotations.csv,optional_not_included,Five drug-level expression-weighted kinome annotations,Generate locally only if source terms permit
+data/derived/prespecified_endpoint_annotation_pairs.csv,optional_not_included,Locked 18-test family,Generate locally if complete reproduction is required
+data/derived/drug_kinome_promiscuity.csv,optional_not_included,Mean kinome inhibition by drug,Generate locally only if source terms permit
+data/derived/paec_enrichment.csv,optional_not_included,Endpoint-by-threshold PAEC enrichment results,Accepted results are in published workbook
+data/derived/paec_drug_score_models.csv,optional_not_included,Exploratory PAEC score model estimates,Accepted results are in published workbook
+

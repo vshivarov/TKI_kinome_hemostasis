@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite the article below."
+title: "TKI kinome hemostasis pharmacovigilance reproducibility repository"
+type: software
+authors:
+  - family-names: Shivarov
+    given-names: Velizar
+    orcid: "https://orcid.org/0000-0001-5362-7999"
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/vshivarov/TKI_kinome_hemostasis"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Shivarov
+      given-names: Velizar
+  title: "Drug-centered pharmacovigilance of hemostatic and vascular events across kinase inhibitors with exploratory kinome annotation"
+  journal: "Blood Vessels, Thrombosis & Hemostasis"
+  year: 2026
+  doi: "10.1016/j.bvth.2026.100241"
+

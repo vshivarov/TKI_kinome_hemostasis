@@ -1,0 +1,14 @@
+results/
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+*.log
+*.tmp
+*.bak
+data/raw/
+data/private/
+credentials/
+.env
+

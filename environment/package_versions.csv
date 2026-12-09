@@ -1,0 +1,13 @@
+package,version,status
+R,4.4.1,recorded
+data.table,1.18.4,recorded
+ggplot2,4.0.3,recorded
+scales,1.4.0,recorded
+patchwork,1.3.0,recorded
+clubSandwich,NA,version_not_recorded_in_available_sessionInfo
+dplyr,1.2.1,recorded_supporting_pipeline
+tidyr,1.3.2,recorded_supporting_pipeline
+stringr,1.6.0,recorded_supporting_pipeline
+readr,2.2.0,recorded_supporting_pipeline
+tibble,3.3.1,recorded_supporting_pipeline
+ggsci,5.0.0,recorded_figure_pipeline
