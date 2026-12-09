@@ -19,12 +19,8 @@ R/
   BloodVTH_end_to_end.R
 data/
   derived/
-    model_cells.csv.gz
-    drug_annotations.csv
-    prespecified_endpoint_annotation_pairs.csv
-    drug_kinome_promiscuity.csv
-    paec_enrichment.csv
-    paec_drug_score_models.csv
+    README.md
+    [optional computational inputs not included]
   README.md
 metadata/
   DATA_DICTIONARY.md
@@ -94,5 +90,5 @@ The repository bundle includes unchanged copies of the two files published with 
 
 ## License
 
-Code is released under the MIT License. Data files remain governed by their source-specific terms and the notice in `data/README.md`.
+Code is released under the MIT License. Optional computational inputs remain governed by their source-specific terms and `data/README.md`. Published supplementary files retain the publisher's CC BY-NC-ND license described in `publication_supplements/README.md`.
 

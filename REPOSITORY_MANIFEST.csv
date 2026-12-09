@@ -1,5 +1,5 @@
 path,required_for_public_release,purpose
-R/BloodVTH_end_to_end.R,yes,Single export and reproduction workflow
+R/BloodVTH_end_to_end.R,yes,Consolidated workflow documenting the principal revision analyses and figures
 data/README.md,yes,Data availability and redistribution restrictions
 data/derived/model_cells.csv.gz,not_in_archival_release,Optional grouped model cells generated locally
 data/derived/drug_annotations.csv,not_in_archival_release,Optional drug-level exploratory annotations
