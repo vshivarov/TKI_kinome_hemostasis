@@ -4,7 +4,7 @@ data.table,1.18.4,recorded
 ggplot2,4.0.3,recorded
 scales,1.4.0,recorded
 patchwork,1.3.0,recorded
-clubSandwich,NA,version_not_recorded_in_available_sessionInfo
+clubSandwich,0.7.0,recorded
 dplyr,1.2.1,recorded_supporting_pipeline
 tidyr,1.3.2,recorded_supporting_pipeline
 stringr,1.6.0,recorded_supporting_pipeline
